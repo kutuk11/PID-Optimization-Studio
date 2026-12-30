@@ -1,0 +1,17 @@
+PID Optimization Studio V2.2 - son teslim sürümü
+1. Portable kullanıyorsan Windows 10/11 x64'te ZIP'in tamamını ayıkla;
+   PID_Studio.exe'ye çift tıkla. Python kurmana gerek yok.
+2. Kaynak kod: Python 3.12 ile VS Code'da aç ve CALISTIR.bat'a çift tıkla
+   veya README'deki PowerShell komutlarını kullan.
+3. Simülasyon: varsayılan 0.5 s gecikme ve başlangıç PID'yi incele.
+4. Optimizasyon: hızlı kontrol için NP=10, MaxFEs=120, seed=42.
+   NumPy DE ve NumPy NSGA-II seç; Deneyi başlat.
+5. Sonuçlar: grafiklerden eğitim, doğrulama, Pareto ve yakınsamayı seç.
+   PID satırından simülasyona aktar.
+6. Karşılaştırmalı deneyler: 1 koşu, 120 FEs ile hızlı test;
+   30 koşu / 120 FEs ile hazır deneyin tekrarı.
+7. Hazır ana deney: results_example (30 seed x 5 yöntem).
+   Hazır L2O genelleme deneyi: results_generalization.
+8. Eski 300/260 saniye gecikmeli V2.0 sonuçlarını bu sürümle kıyaslama.
+   Öğrenilmiş eski model yeniden kullanılamaz.
+9. Detaylar ve GitHub'a koyulacak dosyalar için README.md.

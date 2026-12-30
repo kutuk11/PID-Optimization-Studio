@@ -1,0 +1,11 @@
+{
+  "tasks": 6,
+  "runs": 5,
+  "budget": 120,
+  "task_seed": 2701,
+  "first_run_seed": 1000,
+  "delay_s": 0.5,
+  "dt_s": 0.5,
+  "offline_FEs": 5760,
+  "model_version": "delay_0.5_v1"
+}

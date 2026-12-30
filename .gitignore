@@ -1,0 +1,15 @@
+.venv/
+.venv_old/
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+results_gui/
+results_batch/
+results_check*/
+results_my_*/
+results_reference*/
+acilis_hatasi.txt
+*.exe
+build/
+dist/

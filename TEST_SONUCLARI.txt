@@ -1,0 +1,38 @@
+PID Optimization Studio V2.2 — 30.12.2026
+Linux x64, Python 3.12, NumPy 2.3.5, SciPy 1.17.0, Numba 0.68.1, PySide6 6.12.1, pymoo 0.6.2.1
+
+test_de_budget (test_algorithms.AlgorithmTests.test_de_budget) ... ok
+test_fronts (test_algorithms.AlgorithmTests.test_fronts) ... ok
+test_nsga_budget_and_repeatability (test_algorithms.AlgorithmTests.test_nsga_budget_and_repeatability) ... ok
+test_current_timing (test_model.ModelTests.test_current_timing) ... ok
+test_invariants (test_model.ModelTests.test_invariants) ... ok
+test_repeatability_and_budget (test_model.ModelTests.test_repeatability_and_budget) ... ok
+test_zero_controller (test_model.ModelTests.test_zero_controller) ... ok
+test_budget_repeatability (test_new_algorithms.NewAlgorithms.test_budget_repeatability) ... ok
+test_learned (test_new_algorithms.NewAlgorithms.test_learned) ... ok
+test_archive (test_progress.ProgressTests.test_archive) ... ok
+test_custom_settings (test_progress.ProgressTests.test_custom_settings) ... ok
+test_scipy_population (test_progress.ProgressTests.test_scipy_population) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.043s
+
+OK
+
+SciPy / pymoo — ortak 120 FEs referans testi:
+DE (SciPy) | FEs: 120 | Çok amaçlı FEs: 120 | NSGA-II (pymoo)
+nominal_egitim Başlangıç PID MAE=52.177 TV=8.147 J=0.5299
+nominal_egitim DE (SciPy) MAE=2.884 TV=12.054 J=0.0409
+nominal_egitim NSGA-II (pymoo) MAE=2.787 TV=12.433 J=0.0403
+ayri_dogrulama Başlangıç PID MAE=28.152 TV=16.720 J=0.2982
+ayri_dogrulama DE (SciPy) MAE=27.349 TV=16.777 J=0.2903
+ayri_dogrulama NSGA-II (pymoo) MAE=24.101 TV=17.105 J=0.2581
+
+Qt arayüzü (Linux offscreen platform):
+Optimization GUI: Deney tamamlandı. Sonuçlar sekmesinden inceleyebilirsin.
+Batch GUI: Tamamlandı
+Results import, apply PID OK
+
+Ana deney: 30 x 5 x 120 = 18000 online FEs; tamamlandı.
+Ayrı genelleme: 6 görev x 5 koşu x 2 yöntem x 120 FEs; tamamlandı.
+Windows x64 GUI başlatıcı PE32+ olarak çapraz derlendi. Windows üzerinde doğrudan açılış testi yapılmadı.

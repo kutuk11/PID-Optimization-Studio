@@ -1,0 +1,3 @@
+Zig 0.15.2 ile Windows x64 başlatıcı derleme (proje kökünden):
+zig cc -target x86_64-windows-gnu -O2 -municode -Wl,--subsystem,windows tools/launcher.c -o PID_Studio.exe -luser32
+Başlatıcı, runtime/pythonw.exe ve app/portable_start.py dosyalarını kendi konumuna göre çalıştırır. Python paketleri ayrı runtime klasöründe bulunmalıdır.
